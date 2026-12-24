@@ -10,7 +10,7 @@ Additionally, the project provides the capability to dynamically create download
 
 ## Deploy
 
-[Demo](https://preeminent-hotteok-942a68.netlify.app/) hosted with  [Netlify](https://www.netlify.com/).
+[Demo](https://qrcode-generator-react-alpha.vercel.app) hosted with [Vercel](https://vercel.com/).
 
 ## Features
 
