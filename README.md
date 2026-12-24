@@ -1,55 +1,59 @@
-# QR Code Reader/Generator
+<p align="center">
+  <img alt="" src="public/icon.svg" width="56" />
+</p>
+<h1 align="center">QR Code</h1>
+<p align="center">
+  Turn a link or a message into a QR code, or read one from a picture.
+</p>
+<p align="center">
+  <a href="https://qrcode-generator-react-alpha.vercel.app"><b>Open the site</b></a> ·
+  <a href="https://geisiel.com"><b>Portfolio</b></a>
+</p>
 
-This project is an application that allows users to generate QR Codes in real-time based on user-provided input. With this functionality, users can easily create QR Codes for various purposes such as sharing contact information, website links, custom messages, and more.
+<p align="center">
+  <img alt="A link typed into the generator becomes a QR code, and the reader turns the saved code back into the link" src="src/images/preview.gif" width="720" />
+</p>
 
-Additionally, the project provides the capability to dynamically create download links for the generated QR Codes. This allows users to download the generated QR Codes and use them in their projects, printed materials, or share them with others.
+## What you see
 
-## Preview
+The arrows at the top switch between the generator and the reader.
 
-![App Gif](https://github.com/GeisielMelo/qrcode-generator/blob/master/src/images/preview.gif?raw=true)
+| Side | What it does |
+| --- | --- |
+| Generator | Draws the code as you type, and saves it as a PNG image of 600 x 600 pixels |
+| Reader | Opens a PNG or JPG picture and shows the text inside its code |
 
-## Deploy
+## How it works
 
-[Demo](https://qrcode-generator-react-alpha.vercel.app) hosted with [Vercel](https://vercel.com/).
+Your browser makes and reads the codes, so the text and pictures are never sent to a server.
 
-## Features
+The text is stored inside the code. The ones you save keep working even if this site goes offline.
 
-- Generate a real-time QR Code from the input sent by the user.
-- Create a dynamic download link.
-- QR Code reader: Upload a QR code image and view the message inside it.
+## Limits
 
-## Tech
+- The reader can't use the camera.
+- You can't change the colors or add a logo.
 
-- React
-- Node.js
-- Styled Components
+## Tech stack
 
-## Setup
+- [React](https://react.dev) 18, with styled-components and Material UI icons
+- [react-qr-code](https://github.com/rosskhanas/react-qr-code) draws the code on the page
+- [qrcode](https://github.com/soldair/node-qrcode) makes the image you download
+- [qr-scanner](https://github.com/nimiq/qr-scanner) reads the pictures
 
-Clone the projects to the desired location on your computer.
+## Running it
+
+You need [Node.js](https://nodejs.org).
+
 ```bash
-    git clone https://github.com/GeisielMelo/qrcode-generator.git
+git clone https://github.com/GeisielMelo/qrcode-generator-react.git
+cd qrcode-generator-react
+npm install
+npm start
 ```
 
-```bash
-# Navigate to the directory.
-$ cd qrcode-generator
-
-# Install necessary dependencies
-$ npm install
-
-# Start the app.
-$ npm start
-
-# The terminal will display the local address where the application is being executed. Simply enter the same address in your preferred browser. The address used in creating this project was:
-
-http://localhost:3000/
-```
-
-## Authors
-
-- [@GeisielMelo](https://github.com/GeisielMelo)
+The site opens at <http://localhost:3000>.
 
 ## License
 
-- [MIT](https://choosealicense.com/licenses/mit/)
+[MIT](LICENSE)
