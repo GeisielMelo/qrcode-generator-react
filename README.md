@@ -36,7 +36,7 @@ The text is stored inside the code. The ones you save keep working even if this 
 
 ## Tech stack
 
-- [React](https://react.dev) 18, with styled-components and Material UI icons
+- [React](https://react.dev) 19, with styled-components and Material UI icons
 - [react-qr-code](https://github.com/rosskhanas/react-qr-code) draws the code on the page
 - [qrcode](https://github.com/soldair/node-qrcode) makes the image you download
 - [qr-scanner](https://github.com/nimiq/qr-scanner) reads the pictures
@@ -49,10 +49,10 @@ You need [Node.js](https://nodejs.org).
 git clone https://github.com/GeisielMelo/qrcode-generator-react.git
 cd qrcode-generator-react
 npm install
-npm start
+npm run dev
 ```
 
-The site opens at <http://localhost:3000>.
+The site opens at <http://localhost:5173>.
 
 ## License
 

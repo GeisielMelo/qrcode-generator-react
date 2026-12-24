@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import Wrapper from "../components/Wrapper";
 import SwitchPage from "../components/SwitchPage";
 import Title from "../components/Title";

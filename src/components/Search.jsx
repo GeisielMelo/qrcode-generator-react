@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import QRCodeLink from "qrcode";
 import styled from "styled-components";
 import QRCodeImage from "./QRCodeImage";

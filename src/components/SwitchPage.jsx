@@ -1,4 +1,3 @@
-import React from "react";
 import styled from "styled-components";
 import SwitchLeftIcon from "@mui/icons-material/SwitchLeft";
 import SwitchRightIcon from "@mui/icons-material/SwitchRight";
