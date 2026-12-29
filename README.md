@@ -27,7 +27,7 @@ The arrows at the top switch between the generator and the reader.
 
 Your browser makes and reads the codes, so the text and pictures are never sent to a server.
 
-The text is stored inside the code. The ones you save keep working even if this site goes offline.
+The text is stored inside the code, so the ones you save keep working even if this site goes offline.
 
 ## Limits
 
